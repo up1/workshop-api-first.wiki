@@ -6,5 +6,5 @@
   * Testing
   * Mock server
 * Tools
-  * Postman
+  * [Postman](Postman-workshop)
   * Swagger
