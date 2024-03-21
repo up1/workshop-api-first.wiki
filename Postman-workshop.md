@@ -50,3 +50,21 @@ Use function
 ```
 MyHelpers.login(pm,'','')
 ```
+
+## Convert Postman collection to Open API/Swagger
+```
+const res = pm.response.json();
+const collection = JSON.stringify(res.collection);
+
+pm.sendRequest({
+    url: `https://demo.postmansolutions.com/postman2openapi`,
+    method: 'POST',
+    header: 'Content-Type:application/json',
+    body: {
+        mode: 'raw',
+        raw: collection
+    }
+}, (err, res) => {
+    pm.visualizer.set(`<textarea style="width: 100vw; height: 100vh; font-family: monospace;">${res.text()}</textarea>`);
+});
+```
