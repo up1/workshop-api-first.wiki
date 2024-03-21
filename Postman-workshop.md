@@ -1,5 +1,8 @@
 # Postman workshop
 
+## Mock server
+* [How a Postman mock server matches requests to saved examples](https://learning.postman.com/docs/designing-and-developing-your-api/mocking-data/matching-algorithm/)
+
 ## Use [newman](https://www.npmjs.com/package/newman) to run in command line
 ```
 $npm i -g newman
