@@ -10,3 +10,40 @@ $newman run <your collection file>
 * Manage flow
 * Reuse request
 * Retry fail case
+
+### Reuse function in pre-request-script
+
+Login and save token into env
+```
+MyHelpers = {
+    login(pm, username, password) {
+        const config = {
+            method: 'POST',
+            url: 'https://dummyjson.com/auth/login',
+            header: {
+                'Content-Type': 'application/json'
+            },
+            body: {
+                mode: 'raw',
+                raw: JSON.stringify({
+                    username: 'kminchelle',
+                    password: '0lelplR'
+                })
+            }
+        };
+         pm.sendRequest(config, (err, response) => {
+            if (err) {
+                console.log('Error:', err);
+            } else {
+                console.log('Pre-request script response:', response.json());
+                pm.collectionVariables.set("USER_TOKEN", response.json().token);
+            }
+        });
+    }
+}
+```
+
+Use function
+```
+MyHelpers.login(pm,'','')
+```
