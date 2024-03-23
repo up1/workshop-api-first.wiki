@@ -52,6 +52,13 @@ Use function
 MyHelpers.login(pm,'','')
 ```
 
+## Reuse function from Global variable
+* Use [eval function !!](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval)
+```
+eval(postman.getGlobalVariable("SHARED_CODE"));
+MyHelpers.login(pm, '', '');
+```
+
 ## Convert Postman collection to Open API/Swagger
 ```
 const res = pm.response.json();
