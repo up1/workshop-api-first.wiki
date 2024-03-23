@@ -5,6 +5,7 @@
    * Use x-mock-response-name
 
 ## Use [newman](https://www.npmjs.com/package/newman) to run in command line
+* [HTML extra report](newman-reporter-htmlextra)
 ```
 $npm i -g newman
 $newman run <your collection file>
