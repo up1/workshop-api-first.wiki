@@ -80,3 +80,4 @@ pm.sendRequest({
 
 ### Reference websites
 * [Adding External Libraries in Postman](https://blog.postman.com/adding-external-libraries-in-postman/)
+* [Postman to K6](https://github.com/apideck-libraries/postman-to-k6)
